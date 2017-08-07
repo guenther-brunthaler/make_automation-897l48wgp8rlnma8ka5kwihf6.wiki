@@ -2,6 +2,14 @@ Welcome to the make_automation-897l48wgp8rlnma8ka5kwihf6 wiki!
 
 This project provides the infrastructure for simple POSIX-compilant Makefiles which can be used for populating likewise simple projects.
 
+The main advantage over completely hand-written Makefiles is that they provide "make depend" for auto-detecting source files and their dependencies, so you do not need to put that stuff into the Makefiles manually.
+
+I frequently use them for small projects for which GNU automake seems to be total overkill.
+
+There is also no need for running a configure.sh - running "make" alone suffices.
+
+Also, the Makefile is small - nothing like the huge beast created by autotools.
+
 There are two branches:
 
 "bin" creates an executable for every *.c file found in the current directory. All of them can be linked against any number of libraries (but they will all be linked against the same libraries).
